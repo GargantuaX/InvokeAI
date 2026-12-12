@@ -1,0 +1,1913 @@
+{
+  "schema_version": 2,
+  "revision": 1,
+  "provider": {
+    "id": "yir",
+    "name": "Yir",
+    "description": "Image generation through Yir, which routes each job to an available upstream channel and falls back to another when an attempt fails.",
+    "protocol": "yir_jobs",
+    "base_url": "https://gateway.yir.ai",
+    "auth": "bearer"
+  },
+  "models": [
+    {
+      "provider_model_id": "prodia/flux-fast-schnell",
+      "name": "Yir FLUX Fast Schnell",
+      "description": "FLUX.1 Schnell text-to-image generation in 4 steps, square 1K only, through Yir. Requires a configured Yir API key and may incur provider usage costs.",
+      "capabilities": {
+        "modes": [
+          "txt2img"
+        ],
+        "supports_negative_prompt": false,
+        "supports_seed": false,
+        "max_images_per_request": 1,
+        "allowed_aspect_ratios": [
+          "1:1"
+        ],
+        "resolution_presets": [
+          {
+            "label": "1:1 (1K) — 1024×1024",
+            "aspect_ratio": "1:1",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 1024
+          }
+        ]
+      },
+      "default_settings": {
+        "width": 1024,
+        "height": 1024,
+        "num_images": 1
+      },
+      "panel_schema": {
+        "image": [
+          {
+            "name": "dimensions"
+          }
+        ]
+      }
+    },
+    {
+      "provider_model_id": "alibaba/z-image-turbo",
+      "name": "Yir Z-Image Turbo",
+      "description": "Alibaba Z-Image Turbo text-to-image generation through Yir. Requires a configured Yir API key and may incur provider usage costs.",
+      "capabilities": {
+        "modes": [
+          "txt2img"
+        ],
+        "supports_negative_prompt": false,
+        "supports_seed": false,
+        "max_images_per_request": 1,
+        "allowed_aspect_ratios": [
+          "1:1",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:3",
+          "9:16",
+          "16:9"
+        ],
+        "resolution_presets": [
+          {
+            "label": "1:1 (1K) — 1024×1024",
+            "aspect_ratio": "1:1",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 1024
+          },
+          {
+            "label": "2:3 (1K) — 672×1008",
+            "aspect_ratio": "2:3",
+            "image_size": "1K",
+            "width": 672,
+            "height": 1008
+          },
+          {
+            "label": "3:2 (1K) — 1008×672",
+            "aspect_ratio": "3:2",
+            "image_size": "1K",
+            "width": 1008,
+            "height": 672
+          },
+          {
+            "label": "3:4 (1K) — 768×1024",
+            "aspect_ratio": "3:4",
+            "image_size": "1K",
+            "width": 768,
+            "height": 1024
+          },
+          {
+            "label": "4:3 (1K) — 1024×768",
+            "aspect_ratio": "4:3",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 768
+          },
+          {
+            "label": "9:16 (1K) — 576×1024",
+            "aspect_ratio": "9:16",
+            "image_size": "1K",
+            "width": 576,
+            "height": 1024
+          },
+          {
+            "label": "16:9 (1K) — 1024×576",
+            "aspect_ratio": "16:9",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 576
+          },
+          {
+            "label": "1:1 (2K) — 2048×2048",
+            "aspect_ratio": "1:1",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 2048
+          },
+          {
+            "label": "2:3 (2K) — 1344×2016",
+            "aspect_ratio": "2:3",
+            "image_size": "2K",
+            "width": 1344,
+            "height": 2016
+          },
+          {
+            "label": "3:2 (2K) — 2016×1344",
+            "aspect_ratio": "3:2",
+            "image_size": "2K",
+            "width": 2016,
+            "height": 1344
+          },
+          {
+            "label": "3:4 (2K) — 1536×2048",
+            "aspect_ratio": "3:4",
+            "image_size": "2K",
+            "width": 1536,
+            "height": 2048
+          },
+          {
+            "label": "4:3 (2K) — 2048×1536",
+            "aspect_ratio": "4:3",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "label": "9:16 (2K) — 1152×2048",
+            "aspect_ratio": "9:16",
+            "image_size": "2K",
+            "width": 1152,
+            "height": 2048
+          },
+          {
+            "label": "16:9 (2K) — 2048×1152",
+            "aspect_ratio": "16:9",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1152
+          }
+        ]
+      },
+      "default_settings": {
+        "width": 1024,
+        "height": 1024,
+        "num_images": 1
+      },
+      "panel_schema": {
+        "image": [
+          {
+            "name": "dimensions"
+          }
+        ]
+      }
+    },
+    {
+      "provider_model_id": "alibaba/qwen-image-2.1",
+      "name": "Yir Qwen Image 2.1",
+      "description": "Alibaba Qwen Image 2.1 text-to-image generation through Yir. Requires a configured Yir API key and may incur provider usage costs.",
+      "capabilities": {
+        "modes": [
+          "txt2img"
+        ],
+        "supports_negative_prompt": false,
+        "supports_seed": false,
+        "max_images_per_request": 1,
+        "allowed_aspect_ratios": [
+          "1:1",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:3",
+          "9:16",
+          "16:9"
+        ],
+        "resolution_presets": [
+          {
+            "label": "1:1 (1K) — 1024×1024",
+            "aspect_ratio": "1:1",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 1024
+          },
+          {
+            "label": "2:3 (1K) — 672×1008",
+            "aspect_ratio": "2:3",
+            "image_size": "1K",
+            "width": 672,
+            "height": 1008
+          },
+          {
+            "label": "3:2 (1K) — 1008×672",
+            "aspect_ratio": "3:2",
+            "image_size": "1K",
+            "width": 1008,
+            "height": 672
+          },
+          {
+            "label": "3:4 (1K) — 768×1024",
+            "aspect_ratio": "3:4",
+            "image_size": "1K",
+            "width": 768,
+            "height": 1024
+          },
+          {
+            "label": "4:3 (1K) — 1024×768",
+            "aspect_ratio": "4:3",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 768
+          },
+          {
+            "label": "9:16 (1K) — 576×1024",
+            "aspect_ratio": "9:16",
+            "image_size": "1K",
+            "width": 576,
+            "height": 1024
+          },
+          {
+            "label": "16:9 (1K) — 1024×576",
+            "aspect_ratio": "16:9",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 576
+          },
+          {
+            "label": "1:1 (2K) — 2048×2048",
+            "aspect_ratio": "1:1",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 2048
+          },
+          {
+            "label": "2:3 (2K) — 1344×2016",
+            "aspect_ratio": "2:3",
+            "image_size": "2K",
+            "width": 1344,
+            "height": 2016
+          },
+          {
+            "label": "3:2 (2K) — 2016×1344",
+            "aspect_ratio": "3:2",
+            "image_size": "2K",
+            "width": 2016,
+            "height": 1344
+          },
+          {
+            "label": "3:4 (2K) — 1536×2048",
+            "aspect_ratio": "3:4",
+            "image_size": "2K",
+            "width": 1536,
+            "height": 2048
+          },
+          {
+            "label": "4:3 (2K) — 2048×1536",
+            "aspect_ratio": "4:3",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "label": "9:16 (2K) — 1152×2048",
+            "aspect_ratio": "9:16",
+            "image_size": "2K",
+            "width": 1152,
+            "height": 2048
+          },
+          {
+            "label": "16:9 (2K) — 2048×1152",
+            "aspect_ratio": "16:9",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1152
+          }
+        ]
+      },
+      "default_settings": {
+        "width": 1024,
+        "height": 1024,
+        "num_images": 1
+      },
+      "panel_schema": {
+        "image": [
+          {
+            "name": "dimensions"
+          }
+        ]
+      }
+    },
+    {
+      "provider_model_id": "bytedance/seedream-5.0-pro",
+      "name": "Yir Seedream 5.0 Pro",
+      "description": "ByteDance Seedream 5.0 Pro text-to-image generation through Yir. Requires a configured Yir API key and may incur provider usage costs.",
+      "capabilities": {
+        "modes": [
+          "txt2img"
+        ],
+        "supports_negative_prompt": false,
+        "supports_seed": false,
+        "max_images_per_request": 1,
+        "allowed_aspect_ratios": [
+          "1:1",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:3",
+          "9:16",
+          "16:9",
+          "21:9"
+        ],
+        "resolution_presets": [
+          {
+            "label": "1:1 (1K) — 1024×1024",
+            "aspect_ratio": "1:1",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 1024
+          },
+          {
+            "label": "2:3 (1K) — 672×1008",
+            "aspect_ratio": "2:3",
+            "image_size": "1K",
+            "width": 672,
+            "height": 1008
+          },
+          {
+            "label": "3:2 (1K) — 1008×672",
+            "aspect_ratio": "3:2",
+            "image_size": "1K",
+            "width": 1008,
+            "height": 672
+          },
+          {
+            "label": "3:4 (1K) — 768×1024",
+            "aspect_ratio": "3:4",
+            "image_size": "1K",
+            "width": 768,
+            "height": 1024
+          },
+          {
+            "label": "4:3 (1K) — 1024×768",
+            "aspect_ratio": "4:3",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 768
+          },
+          {
+            "label": "9:16 (1K) — 576×1024",
+            "aspect_ratio": "9:16",
+            "image_size": "1K",
+            "width": 576,
+            "height": 1024
+          },
+          {
+            "label": "16:9 (1K) — 1024×576",
+            "aspect_ratio": "16:9",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 576
+          },
+          {
+            "label": "21:9 (1K) — 1008×432",
+            "aspect_ratio": "21:9",
+            "image_size": "1K",
+            "width": 1008,
+            "height": 432
+          },
+          {
+            "label": "1:1 (2K) — 2048×2048",
+            "aspect_ratio": "1:1",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 2048
+          },
+          {
+            "label": "2:3 (2K) — 1344×2016",
+            "aspect_ratio": "2:3",
+            "image_size": "2K",
+            "width": 1344,
+            "height": 2016
+          },
+          {
+            "label": "3:2 (2K) — 2016×1344",
+            "aspect_ratio": "3:2",
+            "image_size": "2K",
+            "width": 2016,
+            "height": 1344
+          },
+          {
+            "label": "3:4 (2K) — 1536×2048",
+            "aspect_ratio": "3:4",
+            "image_size": "2K",
+            "width": 1536,
+            "height": 2048
+          },
+          {
+            "label": "4:3 (2K) — 2048×1536",
+            "aspect_ratio": "4:3",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "label": "9:16 (2K) — 1152×2048",
+            "aspect_ratio": "9:16",
+            "image_size": "2K",
+            "width": 1152,
+            "height": 2048
+          },
+          {
+            "label": "16:9 (2K) — 2048×1152",
+            "aspect_ratio": "16:9",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1152
+          },
+          {
+            "label": "21:9 (2K) — 2016×864",
+            "aspect_ratio": "21:9",
+            "image_size": "2K",
+            "width": 2016,
+            "height": 864
+          }
+        ]
+      },
+      "default_settings": {
+        "width": 1024,
+        "height": 1024,
+        "num_images": 1
+      },
+      "panel_schema": {
+        "image": [
+          {
+            "name": "dimensions"
+          }
+        ]
+      }
+    },
+    {
+      "provider_model_id": "bytedance/seedream-5.5",
+      "name": "Yir Seedream 5.5",
+      "description": "ByteDance Seedream 5.5 text-to-image generation through Yir. Requires a configured Yir API key and may incur provider usage costs.",
+      "capabilities": {
+        "modes": [
+          "txt2img"
+        ],
+        "supports_negative_prompt": false,
+        "supports_seed": false,
+        "max_images_per_request": 1,
+        "allowed_aspect_ratios": [
+          "1:1",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:3",
+          "9:16",
+          "16:9",
+          "21:9"
+        ],
+        "resolution_presets": [
+          {
+            "label": "1:1 (1K) — 1024×1024",
+            "aspect_ratio": "1:1",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 1024
+          },
+          {
+            "label": "2:3 (1K) — 672×1008",
+            "aspect_ratio": "2:3",
+            "image_size": "1K",
+            "width": 672,
+            "height": 1008
+          },
+          {
+            "label": "3:2 (1K) — 1008×672",
+            "aspect_ratio": "3:2",
+            "image_size": "1K",
+            "width": 1008,
+            "height": 672
+          },
+          {
+            "label": "3:4 (1K) — 768×1024",
+            "aspect_ratio": "3:4",
+            "image_size": "1K",
+            "width": 768,
+            "height": 1024
+          },
+          {
+            "label": "4:3 (1K) — 1024×768",
+            "aspect_ratio": "4:3",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 768
+          },
+          {
+            "label": "9:16 (1K) — 576×1024",
+            "aspect_ratio": "9:16",
+            "image_size": "1K",
+            "width": 576,
+            "height": 1024
+          },
+          {
+            "label": "16:9 (1K) — 1024×576",
+            "aspect_ratio": "16:9",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 576
+          },
+          {
+            "label": "21:9 (1K) — 1008×432",
+            "aspect_ratio": "21:9",
+            "image_size": "1K",
+            "width": 1008,
+            "height": 432
+          },
+          {
+            "label": "1:1 (2K) — 2048×2048",
+            "aspect_ratio": "1:1",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 2048
+          },
+          {
+            "label": "2:3 (2K) — 1344×2016",
+            "aspect_ratio": "2:3",
+            "image_size": "2K",
+            "width": 1344,
+            "height": 2016
+          },
+          {
+            "label": "3:2 (2K) — 2016×1344",
+            "aspect_ratio": "3:2",
+            "image_size": "2K",
+            "width": 2016,
+            "height": 1344
+          },
+          {
+            "label": "3:4 (2K) — 1536×2048",
+            "aspect_ratio": "3:4",
+            "image_size": "2K",
+            "width": 1536,
+            "height": 2048
+          },
+          {
+            "label": "4:3 (2K) — 2048×1536",
+            "aspect_ratio": "4:3",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "label": "9:16 (2K) — 1152×2048",
+            "aspect_ratio": "9:16",
+            "image_size": "2K",
+            "width": 1152,
+            "height": 2048
+          },
+          {
+            "label": "16:9 (2K) — 2048×1152",
+            "aspect_ratio": "16:9",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1152
+          },
+          {
+            "label": "21:9 (2K) — 2016×864",
+            "aspect_ratio": "21:9",
+            "image_size": "2K",
+            "width": 2016,
+            "height": 864
+          },
+          {
+            "label": "1:1 (4K) — 4096×4096",
+            "aspect_ratio": "1:1",
+            "image_size": "4K",
+            "width": 4096,
+            "height": 4096
+          },
+          {
+            "label": "2:3 (4K) — 2720×4080",
+            "aspect_ratio": "2:3",
+            "image_size": "4K",
+            "width": 2720,
+            "height": 4080
+          },
+          {
+            "label": "3:2 (4K) — 4080×2720",
+            "aspect_ratio": "3:2",
+            "image_size": "4K",
+            "width": 4080,
+            "height": 2720
+          },
+          {
+            "label": "3:4 (4K) — 3072×4096",
+            "aspect_ratio": "3:4",
+            "image_size": "4K",
+            "width": 3072,
+            "height": 4096
+          },
+          {
+            "label": "4:3 (4K) — 4096×3072",
+            "aspect_ratio": "4:3",
+            "image_size": "4K",
+            "width": 4096,
+            "height": 3072
+          },
+          {
+            "label": "9:16 (4K) — 2304×4096",
+            "aspect_ratio": "9:16",
+            "image_size": "4K",
+            "width": 2304,
+            "height": 4096
+          },
+          {
+            "label": "16:9 (4K) — 4096×2304",
+            "aspect_ratio": "16:9",
+            "image_size": "4K",
+            "width": 4096,
+            "height": 2304
+          },
+          {
+            "label": "21:9 (4K) — 4032×1728",
+            "aspect_ratio": "21:9",
+            "image_size": "4K",
+            "width": 4032,
+            "height": 1728
+          }
+        ]
+      },
+      "default_settings": {
+        "width": 1024,
+        "height": 1024,
+        "num_images": 1
+      },
+      "panel_schema": {
+        "image": [
+          {
+            "name": "dimensions"
+          }
+        ]
+      }
+    },
+    {
+      "provider_model_id": "openai/gpt-image-2",
+      "name": "Yir GPT Image 2",
+      "description": "OpenAI GPT Image 2 text-to-image generation through Yir. Requires a configured Yir API key and may incur provider usage costs.",
+      "capabilities": {
+        "modes": [
+          "txt2img"
+        ],
+        "supports_negative_prompt": false,
+        "supports_seed": false,
+        "max_images_per_request": 1,
+        "allowed_aspect_ratios": [
+          "1:1",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:3",
+          "4:5",
+          "5:4",
+          "9:16",
+          "16:9",
+          "21:9",
+          "9:21"
+        ],
+        "resolution_presets": [
+          {
+            "label": "1:1 (1K) — 1024×1024",
+            "aspect_ratio": "1:1",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 1024
+          },
+          {
+            "label": "2:3 (1K) — 672×1008",
+            "aspect_ratio": "2:3",
+            "image_size": "1K",
+            "width": 672,
+            "height": 1008
+          },
+          {
+            "label": "3:2 (1K) — 1008×672",
+            "aspect_ratio": "3:2",
+            "image_size": "1K",
+            "width": 1008,
+            "height": 672
+          },
+          {
+            "label": "3:4 (1K) — 768×1024",
+            "aspect_ratio": "3:4",
+            "image_size": "1K",
+            "width": 768,
+            "height": 1024
+          },
+          {
+            "label": "4:3 (1K) — 1024×768",
+            "aspect_ratio": "4:3",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 768
+          },
+          {
+            "label": "4:5 (1K) — 768×960",
+            "aspect_ratio": "4:5",
+            "image_size": "1K",
+            "width": 768,
+            "height": 960
+          },
+          {
+            "label": "5:4 (1K) — 960×768",
+            "aspect_ratio": "5:4",
+            "image_size": "1K",
+            "width": 960,
+            "height": 768
+          },
+          {
+            "label": "9:16 (1K) — 576×1024",
+            "aspect_ratio": "9:16",
+            "image_size": "1K",
+            "width": 576,
+            "height": 1024
+          },
+          {
+            "label": "16:9 (1K) — 1024×576",
+            "aspect_ratio": "16:9",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 576
+          },
+          {
+            "label": "21:9 (1K) — 1008×432",
+            "aspect_ratio": "21:9",
+            "image_size": "1K",
+            "width": 1008,
+            "height": 432
+          },
+          {
+            "label": "9:21 (1K) — 432×1008",
+            "aspect_ratio": "9:21",
+            "image_size": "1K",
+            "width": 432,
+            "height": 1008
+          },
+          {
+            "label": "1:1 (2K) — 2048×2048",
+            "aspect_ratio": "1:1",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 2048
+          },
+          {
+            "label": "2:3 (2K) — 1344×2016",
+            "aspect_ratio": "2:3",
+            "image_size": "2K",
+            "width": 1344,
+            "height": 2016
+          },
+          {
+            "label": "3:2 (2K) — 2016×1344",
+            "aspect_ratio": "3:2",
+            "image_size": "2K",
+            "width": 2016,
+            "height": 1344
+          },
+          {
+            "label": "3:4 (2K) — 1536×2048",
+            "aspect_ratio": "3:4",
+            "image_size": "2K",
+            "width": 1536,
+            "height": 2048
+          },
+          {
+            "label": "4:3 (2K) — 2048×1536",
+            "aspect_ratio": "4:3",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "label": "4:5 (2K) — 1600×2000",
+            "aspect_ratio": "4:5",
+            "image_size": "2K",
+            "width": 1600,
+            "height": 2000
+          },
+          {
+            "label": "5:4 (2K) — 2000×1600",
+            "aspect_ratio": "5:4",
+            "image_size": "2K",
+            "width": 2000,
+            "height": 1600
+          },
+          {
+            "label": "9:16 (2K) — 1152×2048",
+            "aspect_ratio": "9:16",
+            "image_size": "2K",
+            "width": 1152,
+            "height": 2048
+          },
+          {
+            "label": "16:9 (2K) — 2048×1152",
+            "aspect_ratio": "16:9",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1152
+          },
+          {
+            "label": "21:9 (2K) — 2016×864",
+            "aspect_ratio": "21:9",
+            "image_size": "2K",
+            "width": 2016,
+            "height": 864
+          },
+          {
+            "label": "9:21 (2K) — 864×2016",
+            "aspect_ratio": "9:21",
+            "image_size": "2K",
+            "width": 864,
+            "height": 2016
+          },
+          {
+            "label": "1:1 (4K) — 4096×4096",
+            "aspect_ratio": "1:1",
+            "image_size": "4K",
+            "width": 4096,
+            "height": 4096
+          },
+          {
+            "label": "2:3 (4K) — 2720×4080",
+            "aspect_ratio": "2:3",
+            "image_size": "4K",
+            "width": 2720,
+            "height": 4080
+          },
+          {
+            "label": "3:2 (4K) — 4080×2720",
+            "aspect_ratio": "3:2",
+            "image_size": "4K",
+            "width": 4080,
+            "height": 2720
+          },
+          {
+            "label": "3:4 (4K) — 3072×4096",
+            "aspect_ratio": "3:4",
+            "image_size": "4K",
+            "width": 3072,
+            "height": 4096
+          },
+          {
+            "label": "4:3 (4K) — 4096×3072",
+            "aspect_ratio": "4:3",
+            "image_size": "4K",
+            "width": 4096,
+            "height": 3072
+          },
+          {
+            "label": "4:5 (4K) — 3264×4080",
+            "aspect_ratio": "4:5",
+            "image_size": "4K",
+            "width": 3264,
+            "height": 4080
+          },
+          {
+            "label": "5:4 (4K) — 4080×3264",
+            "aspect_ratio": "5:4",
+            "image_size": "4K",
+            "width": 4080,
+            "height": 3264
+          },
+          {
+            "label": "9:16 (4K) — 2304×4096",
+            "aspect_ratio": "9:16",
+            "image_size": "4K",
+            "width": 2304,
+            "height": 4096
+          },
+          {
+            "label": "16:9 (4K) — 4096×2304",
+            "aspect_ratio": "16:9",
+            "image_size": "4K",
+            "width": 4096,
+            "height": 2304
+          },
+          {
+            "label": "21:9 (4K) — 4032×1728",
+            "aspect_ratio": "21:9",
+            "image_size": "4K",
+            "width": 4032,
+            "height": 1728
+          },
+          {
+            "label": "9:21 (4K) — 1728×4032",
+            "aspect_ratio": "9:21",
+            "image_size": "4K",
+            "width": 1728,
+            "height": 4032
+          }
+        ]
+      },
+      "default_settings": {
+        "width": 1024,
+        "height": 1024,
+        "num_images": 1
+      },
+      "panel_schema": {
+        "image": [
+          {
+            "name": "dimensions"
+          }
+        ]
+      }
+    },
+    {
+      "provider_model_id": "google/nano-banana-2",
+      "name": "Yir Nano Banana 2",
+      "description": "Google Nano Banana 2 text-to-image generation through Yir. Requires a configured Yir API key and may incur provider usage costs.",
+      "capabilities": {
+        "modes": [
+          "txt2img"
+        ],
+        "supports_negative_prompt": false,
+        "supports_seed": false,
+        "max_images_per_request": 1,
+        "allowed_aspect_ratios": [
+          "1:1",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:3",
+          "4:5",
+          "5:4",
+          "9:16",
+          "16:9",
+          "21:9",
+          "1:4",
+          "4:1",
+          "1:8",
+          "8:1"
+        ],
+        "resolution_presets": [
+          {
+            "label": "1:1 (1K) — 1024×1024",
+            "aspect_ratio": "1:1",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 1024
+          },
+          {
+            "label": "2:3 (1K) — 672×1008",
+            "aspect_ratio": "2:3",
+            "image_size": "1K",
+            "width": 672,
+            "height": 1008
+          },
+          {
+            "label": "3:2 (1K) — 1008×672",
+            "aspect_ratio": "3:2",
+            "image_size": "1K",
+            "width": 1008,
+            "height": 672
+          },
+          {
+            "label": "3:4 (1K) — 768×1024",
+            "aspect_ratio": "3:4",
+            "image_size": "1K",
+            "width": 768,
+            "height": 1024
+          },
+          {
+            "label": "4:3 (1K) — 1024×768",
+            "aspect_ratio": "4:3",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 768
+          },
+          {
+            "label": "4:5 (1K) — 768×960",
+            "aspect_ratio": "4:5",
+            "image_size": "1K",
+            "width": 768,
+            "height": 960
+          },
+          {
+            "label": "5:4 (1K) — 960×768",
+            "aspect_ratio": "5:4",
+            "image_size": "1K",
+            "width": 960,
+            "height": 768
+          },
+          {
+            "label": "9:16 (1K) — 576×1024",
+            "aspect_ratio": "9:16",
+            "image_size": "1K",
+            "width": 576,
+            "height": 1024
+          },
+          {
+            "label": "16:9 (1K) — 1024×576",
+            "aspect_ratio": "16:9",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 576
+          },
+          {
+            "label": "21:9 (1K) — 1008×432",
+            "aspect_ratio": "21:9",
+            "image_size": "1K",
+            "width": 1008,
+            "height": 432
+          },
+          {
+            "label": "1:4 (1K) — 256×1024",
+            "aspect_ratio": "1:4",
+            "image_size": "1K",
+            "width": 256,
+            "height": 1024
+          },
+          {
+            "label": "4:1 (1K) — 1024×256",
+            "aspect_ratio": "4:1",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 256
+          },
+          {
+            "label": "1:8 (1K) — 128×1024",
+            "aspect_ratio": "1:8",
+            "image_size": "1K",
+            "width": 128,
+            "height": 1024
+          },
+          {
+            "label": "8:1 (1K) — 1024×128",
+            "aspect_ratio": "8:1",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 128
+          },
+          {
+            "label": "1:1 (2K) — 2048×2048",
+            "aspect_ratio": "1:1",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 2048
+          },
+          {
+            "label": "2:3 (2K) — 1344×2016",
+            "aspect_ratio": "2:3",
+            "image_size": "2K",
+            "width": 1344,
+            "height": 2016
+          },
+          {
+            "label": "3:2 (2K) — 2016×1344",
+            "aspect_ratio": "3:2",
+            "image_size": "2K",
+            "width": 2016,
+            "height": 1344
+          },
+          {
+            "label": "3:4 (2K) — 1536×2048",
+            "aspect_ratio": "3:4",
+            "image_size": "2K",
+            "width": 1536,
+            "height": 2048
+          },
+          {
+            "label": "4:3 (2K) — 2048×1536",
+            "aspect_ratio": "4:3",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "label": "4:5 (2K) — 1600×2000",
+            "aspect_ratio": "4:5",
+            "image_size": "2K",
+            "width": 1600,
+            "height": 2000
+          },
+          {
+            "label": "5:4 (2K) — 2000×1600",
+            "aspect_ratio": "5:4",
+            "image_size": "2K",
+            "width": 2000,
+            "height": 1600
+          },
+          {
+            "label": "9:16 (2K) — 1152×2048",
+            "aspect_ratio": "9:16",
+            "image_size": "2K",
+            "width": 1152,
+            "height": 2048
+          },
+          {
+            "label": "16:9 (2K) — 2048×1152",
+            "aspect_ratio": "16:9",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1152
+          },
+          {
+            "label": "21:9 (2K) — 2016×864",
+            "aspect_ratio": "21:9",
+            "image_size": "2K",
+            "width": 2016,
+            "height": 864
+          },
+          {
+            "label": "1:4 (2K) — 512×2048",
+            "aspect_ratio": "1:4",
+            "image_size": "2K",
+            "width": 512,
+            "height": 2048
+          },
+          {
+            "label": "4:1 (2K) — 2048×512",
+            "aspect_ratio": "4:1",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 512
+          },
+          {
+            "label": "1:8 (2K) — 256×2048",
+            "aspect_ratio": "1:8",
+            "image_size": "2K",
+            "width": 256,
+            "height": 2048
+          },
+          {
+            "label": "8:1 (2K) — 2048×256",
+            "aspect_ratio": "8:1",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 256
+          },
+          {
+            "label": "1:1 (4K) — 4096×4096",
+            "aspect_ratio": "1:1",
+            "image_size": "4K",
+            "width": 4096,
+            "height": 4096
+          },
+          {
+            "label": "2:3 (4K) — 2720×4080",
+            "aspect_ratio": "2:3",
+            "image_size": "4K",
+            "width": 2720,
+            "height": 4080
+          },
+          {
+            "label": "3:2 (4K) — 4080×2720",
+            "aspect_ratio": "3:2",
+            "image_size": "4K",
+            "width": 4080,
+            "height": 2720
+          },
+          {
+            "label": "3:4 (4K) — 3072×4096",
+            "aspect_ratio": "3:4",
+            "image_size": "4K",
+            "width": 3072,
+            "height": 4096
+          },
+          {
+            "label": "4:3 (4K) — 4096×3072",
+            "aspect_ratio": "4:3",
+            "image_size": "4K",
+            "width": 4096,
+            "height": 3072
+          },
+          {
+            "label": "4:5 (4K) — 3264×4080",
+            "aspect_ratio": "4:5",
+            "image_size": "4K",
+            "width": 3264,
+            "height": 4080
+          },
+          {
+            "label": "5:4 (4K) — 4080×3264",
+            "aspect_ratio": "5:4",
+            "image_size": "4K",
+            "width": 4080,
+            "height": 3264
+          },
+          {
+            "label": "9:16 (4K) — 2304×4096",
+            "aspect_ratio": "9:16",
+            "image_size": "4K",
+            "width": 2304,
+            "height": 4096
+          },
+          {
+            "label": "16:9 (4K) — 4096×2304",
+            "aspect_ratio": "16:9",
+            "image_size": "4K",
+            "width": 4096,
+            "height": 2304
+          },
+          {
+            "label": "21:9 (4K) — 4032×1728",
+            "aspect_ratio": "21:9",
+            "image_size": "4K",
+            "width": 4032,
+            "height": 1728
+          },
+          {
+            "label": "1:4 (4K) — 1024×4096",
+            "aspect_ratio": "1:4",
+            "image_size": "4K",
+            "width": 1024,
+            "height": 4096
+          },
+          {
+            "label": "4:1 (4K) — 4096×1024",
+            "aspect_ratio": "4:1",
+            "image_size": "4K",
+            "width": 4096,
+            "height": 1024
+          },
+          {
+            "label": "1:8 (4K) — 512×4096",
+            "aspect_ratio": "1:8",
+            "image_size": "4K",
+            "width": 512,
+            "height": 4096
+          },
+          {
+            "label": "8:1 (4K) — 4096×512",
+            "aspect_ratio": "8:1",
+            "image_size": "4K",
+            "width": 4096,
+            "height": 512
+          }
+        ]
+      },
+      "default_settings": {
+        "width": 1024,
+        "height": 1024,
+        "num_images": 1
+      },
+      "panel_schema": {
+        "image": [
+          {
+            "name": "dimensions"
+          }
+        ]
+      }
+    },
+    {
+      "provider_model_id": "google/nano-banana-pro",
+      "name": "Yir Nano Banana Pro",
+      "description": "Google Nano Banana Pro text-to-image generation through Yir. Requires a configured Yir API key and may incur provider usage costs.",
+      "capabilities": {
+        "modes": [
+          "txt2img"
+        ],
+        "supports_negative_prompt": false,
+        "supports_seed": false,
+        "max_images_per_request": 1,
+        "allowed_aspect_ratios": [
+          "1:1",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:3",
+          "4:5",
+          "5:4",
+          "9:16",
+          "16:9",
+          "21:9"
+        ],
+        "resolution_presets": [
+          {
+            "label": "1:1 (1K) — 1024×1024",
+            "aspect_ratio": "1:1",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 1024
+          },
+          {
+            "label": "2:3 (1K) — 672×1008",
+            "aspect_ratio": "2:3",
+            "image_size": "1K",
+            "width": 672,
+            "height": 1008
+          },
+          {
+            "label": "3:2 (1K) — 1008×672",
+            "aspect_ratio": "3:2",
+            "image_size": "1K",
+            "width": 1008,
+            "height": 672
+          },
+          {
+            "label": "3:4 (1K) — 768×1024",
+            "aspect_ratio": "3:4",
+            "image_size": "1K",
+            "width": 768,
+            "height": 1024
+          },
+          {
+            "label": "4:3 (1K) — 1024×768",
+            "aspect_ratio": "4:3",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 768
+          },
+          {
+            "label": "4:5 (1K) — 768×960",
+            "aspect_ratio": "4:5",
+            "image_size": "1K",
+            "width": 768,
+            "height": 960
+          },
+          {
+            "label": "5:4 (1K) — 960×768",
+            "aspect_ratio": "5:4",
+            "image_size": "1K",
+            "width": 960,
+            "height": 768
+          },
+          {
+            "label": "9:16 (1K) — 576×1024",
+            "aspect_ratio": "9:16",
+            "image_size": "1K",
+            "width": 576,
+            "height": 1024
+          },
+          {
+            "label": "16:9 (1K) — 1024×576",
+            "aspect_ratio": "16:9",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 576
+          },
+          {
+            "label": "21:9 (1K) — 1008×432",
+            "aspect_ratio": "21:9",
+            "image_size": "1K",
+            "width": 1008,
+            "height": 432
+          },
+          {
+            "label": "1:1 (2K) — 2048×2048",
+            "aspect_ratio": "1:1",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 2048
+          },
+          {
+            "label": "2:3 (2K) — 1344×2016",
+            "aspect_ratio": "2:3",
+            "image_size": "2K",
+            "width": 1344,
+            "height": 2016
+          },
+          {
+            "label": "3:2 (2K) — 2016×1344",
+            "aspect_ratio": "3:2",
+            "image_size": "2K",
+            "width": 2016,
+            "height": 1344
+          },
+          {
+            "label": "3:4 (2K) — 1536×2048",
+            "aspect_ratio": "3:4",
+            "image_size": "2K",
+            "width": 1536,
+            "height": 2048
+          },
+          {
+            "label": "4:3 (2K) — 2048×1536",
+            "aspect_ratio": "4:3",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "label": "4:5 (2K) — 1600×2000",
+            "aspect_ratio": "4:5",
+            "image_size": "2K",
+            "width": 1600,
+            "height": 2000
+          },
+          {
+            "label": "5:4 (2K) — 2000×1600",
+            "aspect_ratio": "5:4",
+            "image_size": "2K",
+            "width": 2000,
+            "height": 1600
+          },
+          {
+            "label": "9:16 (2K) — 1152×2048",
+            "aspect_ratio": "9:16",
+            "image_size": "2K",
+            "width": 1152,
+            "height": 2048
+          },
+          {
+            "label": "16:9 (2K) — 2048×1152",
+            "aspect_ratio": "16:9",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1152
+          },
+          {
+            "label": "21:9 (2K) — 2016×864",
+            "aspect_ratio": "21:9",
+            "image_size": "2K",
+            "width": 2016,
+            "height": 864
+          },
+          {
+            "label": "1:1 (4K) — 4096×4096",
+            "aspect_ratio": "1:1",
+            "image_size": "4K",
+            "width": 4096,
+            "height": 4096
+          },
+          {
+            "label": "2:3 (4K) — 2720×4080",
+            "aspect_ratio": "2:3",
+            "image_size": "4K",
+            "width": 2720,
+            "height": 4080
+          },
+          {
+            "label": "3:2 (4K) — 4080×2720",
+            "aspect_ratio": "3:2",
+            "image_size": "4K",
+            "width": 4080,
+            "height": 2720
+          },
+          {
+            "label": "3:4 (4K) — 3072×4096",
+            "aspect_ratio": "3:4",
+            "image_size": "4K",
+            "width": 3072,
+            "height": 4096
+          },
+          {
+            "label": "4:3 (4K) — 4096×3072",
+            "aspect_ratio": "4:3",
+            "image_size": "4K",
+            "width": 4096,
+            "height": 3072
+          },
+          {
+            "label": "4:5 (4K) — 3264×4080",
+            "aspect_ratio": "4:5",
+            "image_size": "4K",
+            "width": 3264,
+            "height": 4080
+          },
+          {
+            "label": "5:4 (4K) — 4080×3264",
+            "aspect_ratio": "5:4",
+            "image_size": "4K",
+            "width": 4080,
+            "height": 3264
+          },
+          {
+            "label": "9:16 (4K) — 2304×4096",
+            "aspect_ratio": "9:16",
+            "image_size": "4K",
+            "width": 2304,
+            "height": 4096
+          },
+          {
+            "label": "16:9 (4K) — 4096×2304",
+            "aspect_ratio": "16:9",
+            "image_size": "4K",
+            "width": 4096,
+            "height": 2304
+          },
+          {
+            "label": "21:9 (4K) — 4032×1728",
+            "aspect_ratio": "21:9",
+            "image_size": "4K",
+            "width": 4032,
+            "height": 1728
+          }
+        ]
+      },
+      "default_settings": {
+        "width": 1024,
+        "height": 1024,
+        "num_images": 1
+      },
+      "panel_schema": {
+        "image": [
+          {
+            "name": "dimensions"
+          }
+        ]
+      }
+    },
+    {
+      "provider_model_id": "spacexai/grok-imagine-image-2.0",
+      "name": "Yir Grok Imagine Image 2.0",
+      "description": "xAI Grok Imagine Image 2.0 text-to-image generation through Yir. Requires a configured Yir API key and may incur provider usage costs.",
+      "capabilities": {
+        "modes": [
+          "txt2img"
+        ],
+        "supports_negative_prompt": false,
+        "supports_seed": false,
+        "max_images_per_request": 1,
+        "allowed_aspect_ratios": [
+          "1:1",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:3",
+          "9:16",
+          "16:9"
+        ],
+        "resolution_presets": [
+          {
+            "label": "1:1 (1K) — 1024×1024",
+            "aspect_ratio": "1:1",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 1024
+          },
+          {
+            "label": "2:3 (1K) — 672×1008",
+            "aspect_ratio": "2:3",
+            "image_size": "1K",
+            "width": 672,
+            "height": 1008
+          },
+          {
+            "label": "3:2 (1K) — 1008×672",
+            "aspect_ratio": "3:2",
+            "image_size": "1K",
+            "width": 1008,
+            "height": 672
+          },
+          {
+            "label": "3:4 (1K) — 768×1024",
+            "aspect_ratio": "3:4",
+            "image_size": "1K",
+            "width": 768,
+            "height": 1024
+          },
+          {
+            "label": "4:3 (1K) — 1024×768",
+            "aspect_ratio": "4:3",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 768
+          },
+          {
+            "label": "9:16 (1K) — 576×1024",
+            "aspect_ratio": "9:16",
+            "image_size": "1K",
+            "width": 576,
+            "height": 1024
+          },
+          {
+            "label": "16:9 (1K) — 1024×576",
+            "aspect_ratio": "16:9",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 576
+          },
+          {
+            "label": "1:1 (2K) — 2048×2048",
+            "aspect_ratio": "1:1",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 2048
+          },
+          {
+            "label": "2:3 (2K) — 1344×2016",
+            "aspect_ratio": "2:3",
+            "image_size": "2K",
+            "width": 1344,
+            "height": 2016
+          },
+          {
+            "label": "3:2 (2K) — 2016×1344",
+            "aspect_ratio": "3:2",
+            "image_size": "2K",
+            "width": 2016,
+            "height": 1344
+          },
+          {
+            "label": "3:4 (2K) — 1536×2048",
+            "aspect_ratio": "3:4",
+            "image_size": "2K",
+            "width": 1536,
+            "height": 2048
+          },
+          {
+            "label": "4:3 (2K) — 2048×1536",
+            "aspect_ratio": "4:3",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "label": "9:16 (2K) — 1152×2048",
+            "aspect_ratio": "9:16",
+            "image_size": "2K",
+            "width": 1152,
+            "height": 2048
+          },
+          {
+            "label": "16:9 (2K) — 2048×1152",
+            "aspect_ratio": "16:9",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1152
+          }
+        ]
+      },
+      "default_settings": {
+        "width": 1024,
+        "height": 1024,
+        "num_images": 1
+      },
+      "panel_schema": {
+        "image": [
+          {
+            "name": "dimensions"
+          }
+        ]
+      }
+    },
+    {
+      "provider_model_id": "minimax/minimax-h3-image",
+      "name": "Yir MiniMax H3 Image",
+      "description": "MiniMax H3 Image text-to-image generation through Yir. Requires a configured Yir API key and may incur provider usage costs.",
+      "capabilities": {
+        "modes": [
+          "txt2img"
+        ],
+        "supports_negative_prompt": false,
+        "supports_seed": false,
+        "max_images_per_request": 1,
+        "allowed_aspect_ratios": [
+          "1:1",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:3",
+          "4:5",
+          "5:4",
+          "9:16",
+          "16:9",
+          "21:9"
+        ],
+        "resolution_presets": [
+          {
+            "label": "1:1 (1K) — 1024×1024",
+            "aspect_ratio": "1:1",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 1024
+          },
+          {
+            "label": "2:3 (1K) — 672×1008",
+            "aspect_ratio": "2:3",
+            "image_size": "1K",
+            "width": 672,
+            "height": 1008
+          },
+          {
+            "label": "3:2 (1K) — 1008×672",
+            "aspect_ratio": "3:2",
+            "image_size": "1K",
+            "width": 1008,
+            "height": 672
+          },
+          {
+            "label": "3:4 (1K) — 768×1024",
+            "aspect_ratio": "3:4",
+            "image_size": "1K",
+            "width": 768,
+            "height": 1024
+          },
+          {
+            "label": "4:3 (1K) — 1024×768",
+            "aspect_ratio": "4:3",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 768
+          },
+          {
+            "label": "4:5 (1K) — 768×960",
+            "aspect_ratio": "4:5",
+            "image_size": "1K",
+            "width": 768,
+            "height": 960
+          },
+          {
+            "label": "5:4 (1K) — 960×768",
+            "aspect_ratio": "5:4",
+            "image_size": "1K",
+            "width": 960,
+            "height": 768
+          },
+          {
+            "label": "9:16 (1K) — 576×1024",
+            "aspect_ratio": "9:16",
+            "image_size": "1K",
+            "width": 576,
+            "height": 1024
+          },
+          {
+            "label": "16:9 (1K) — 1024×576",
+            "aspect_ratio": "16:9",
+            "image_size": "1K",
+            "width": 1024,
+            "height": 576
+          },
+          {
+            "label": "21:9 (1K) — 1008×432",
+            "aspect_ratio": "21:9",
+            "image_size": "1K",
+            "width": 1008,
+            "height": 432
+          },
+          {
+            "label": "1:1 (2K) — 2048×2048",
+            "aspect_ratio": "1:1",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 2048
+          },
+          {
+            "label": "2:3 (2K) — 1344×2016",
+            "aspect_ratio": "2:3",
+            "image_size": "2K",
+            "width": 1344,
+            "height": 2016
+          },
+          {
+            "label": "3:2 (2K) — 2016×1344",
+            "aspect_ratio": "3:2",
+            "image_size": "2K",
+            "width": 2016,
+            "height": 1344
+          },
+          {
+            "label": "3:4 (2K) — 1536×2048",
+            "aspect_ratio": "3:4",
+            "image_size": "2K",
+            "width": 1536,
+            "height": 2048
+          },
+          {
+            "label": "4:3 (2K) — 2048×1536",
+            "aspect_ratio": "4:3",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1536
+          },
+          {
+            "label": "4:5 (2K) — 1600×2000",
+            "aspect_ratio": "4:5",
+            "image_size": "2K",
+            "width": 1600,
+            "height": 2000
+          },
+          {
+            "label": "5:4 (2K) — 2000×1600",
+            "aspect_ratio": "5:4",
+            "image_size": "2K",
+            "width": 2000,
+            "height": 1600
+          },
+          {
+            "label": "9:16 (2K) — 1152×2048",
+            "aspect_ratio": "9:16",
+            "image_size": "2K",
+            "width": 1152,
+            "height": 2048
+          },
+          {
+            "label": "16:9 (2K) — 2048×1152",
+            "aspect_ratio": "16:9",
+            "image_size": "2K",
+            "width": 2048,
+            "height": 1152
+          },
+          {
+            "label": "21:9 (2K) — 2016×864",
+            "aspect_ratio": "21:9",
+            "image_size": "2K",
+            "width": 2016,
+            "height": 864
+          },
+          {
+            "label": "1:1 (4K) — 4096×4096",
+            "aspect_ratio": "1:1",
+            "image_size": "4K",
+            "width": 4096,
+            "height": 4096
+          },
+          {
+            "label": "2:3 (4K) — 2720×4080",
+            "aspect_ratio": "2:3",
+            "image_size": "4K",
+            "width": 2720,
+            "height": 4080
+          },
+          {
+            "label": "3:2 (4K) — 4080×2720",
+            "aspect_ratio": "3:2",
+            "image_size": "4K",
+            "width": 4080,
+            "height": 2720
+          },
+          {
+            "label": "3:4 (4K) — 3072×4096",
+            "aspect_ratio": "3:4",
+            "image_size": "4K",
+            "width": 3072,
+            "height": 4096
+          },
+          {
+            "label": "4:3 (4K) — 4096×3072",
+            "aspect_ratio": "4:3",
+            "image_size": "4K",
+            "width": 4096,
+            "height": 3072
+          },
+          {
+            "label": "4:5 (4K) — 3264×4080",
+            "aspect_ratio": "4:5",
+            "image_size": "4K",
+            "width": 3264,
+            "height": 4080
+          },
+          {
+            "label": "5:4 (4K) — 4080×3264",
+            "aspect_ratio": "5:4",
+            "image_size": "4K",
+            "width": 4080,
+            "height": 3264
+          },
+          {
+            "label": "9:16 (4K) — 2304×4096",
+            "aspect_ratio": "9:16",
+            "image_size": "4K",
+            "width": 2304,
+            "height": 4096
+          },
+          {
+            "label": "16:9 (4K) — 4096×2304",
+            "aspect_ratio": "16:9",
+            "image_size": "4K",
+            "width": 4096,
+            "height": 2304
+          },
+          {
+            "label": "21:9 (4K) — 4032×1728",
+            "aspect_ratio": "21:9",
+            "image_size": "4K",
+            "width": 4032,
+            "height": 1728
+          }
+        ]
+      },
+      "default_settings": {
+        "width": 1024,
+        "height": 1024,
+        "num_images": 1
+      },
+      "panel_schema": {
+        "image": [
+          {
+            "name": "dimensions"
+          }
+        ]
+      }
+    }
+  ]
+}

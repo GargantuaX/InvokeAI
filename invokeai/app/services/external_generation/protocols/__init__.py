@@ -4,6 +4,7 @@ from invokeai.app.services.external_generation.protocols.dashscope import DashSc
 from invokeai.app.services.external_generation.protocols.gemini_generate_content import GeminiGenerateContentProtocol
 from invokeai.app.services.external_generation.protocols.openai_images import OpenAIImagesProtocol
 from invokeai.app.services.external_generation.protocols.seedream import SeedreamProtocol
+from invokeai.app.services.external_generation.protocols.yir_jobs import YirJobsProtocol
 
 PROTOCOLS: dict[str, type[ExternalProtocol]] = {
     protocol.protocol_id: protocol
@@ -13,6 +14,7 @@ PROTOCOLS: dict[str, type[ExternalProtocol]] = {
         GeminiGenerateContentProtocol,
         OpenAIImagesProtocol,
         SeedreamProtocol,
+        YirJobsProtocol,
     )
 }
 
@@ -25,4 +27,5 @@ __all__ = [
     "GeminiGenerateContentProtocol",
     "OpenAIImagesProtocol",
     "SeedreamProtocol",
+    "YirJobsProtocol",
 ]
